@@ -1,7 +1,7 @@
 <script setup>
-import Counter from '../Counter.vue'
+import HelloWorld from './components/HelloWorld.vue'
 </script>
 
 <template>
-  <Counter />
+  <HelloWorld msg="Vue 3 + Vite" />
 </template>
